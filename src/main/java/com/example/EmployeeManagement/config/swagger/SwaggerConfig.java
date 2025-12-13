@@ -47,7 +47,7 @@ public class SwaggerConfig {
         private ApiInfo apiInfoMetaData() {
             return new ApiInfoBuilder().title("EmployeeManagement")
                     .description("EmployeeManagement Api Documentation")
-                    .contact(new Contact("Tabish", "https://www.stepwaysoftwares.com", "muhammadtabish05@gmail.com"))
+                    .contact(new Contact("kanwar", "https://www.stepwaysoftwares.com", "kanwar@gmail.com"))
                     .license("License of Apis")
                     .licenseUrl("http://www.apache.org/licenses/LICENSE-2.0.html")
                     .version("1.0")
